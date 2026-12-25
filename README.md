@@ -3,7 +3,7 @@
 ## 🚀 Live Demo
 https://tirthxoxo.github.io/bhootu/
 
-![Bhootu Pet live](docs/screenshot.svg)
+![Bhootu Pet live](https://tirthxoxo.github.io/screenshots/bhootu-pet.svg)
 
 **Live demo:** https://tirthxoxo.github.io/bhootu/
 
