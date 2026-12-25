@@ -51,3 +51,16 @@ npm start
 ## Author
 Tirth Darji — [github.com/tirthxoxo](https://github.com/tirthxoxo) · https://tirthxoxo.github.io
 © 2026 Darji Tirthkumar Ketankumar
+
+## Languages & architecture
+- **HTML/CSS/JavaScript** — web pet (live) + Electron Windows app
+- **Kotlin** — Android overlay app (`android/`)
+- **Python** — `companion/server.py` mood/tasks/reminders sync API
+- **SQL (SQLite)** — `companion/schema.sql`
+- **TypeScript** — `src/types.ts` shared mood/task/settings types
+
+### Run companion server
+```bash
+python3 companion/server.py      # http://localhost:8002/health
+cd companion && python3 -m unittest test_server -v
+```
